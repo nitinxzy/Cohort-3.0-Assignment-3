@@ -1,0 +1,651 @@
+@font-face {
+    font-family: mont;
+    src: url(./fi/Montserrat-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: dms;
+    src: url(./fi/DMSerifDisplay-Regular.ttf);
+}
+
+@font-face {
+    font-family: cool;
+    src: url(./fi/Coolvetica\ Rg.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #fbf4ec;
+}
+
+main{
+  min-height: 100%;
+    width: 90%;
+    margin: 10px auto;
+    overflow: hidden;
+    padding-bottom: 20px;
+
+}
+nav{
+    height: 80px;
+    width: 100%;
+  
+}
+#navBox{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* #navBox #navImg{
+    height: 50px;
+    width: 80px;
+    object-fit: cover;
+} */
+
+#navBox #navImg img{
+    height: 60px;
+    width: 170px;
+    object-fit: cover;
+    z-index: 9;
+}
+#menuOption{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    gap: 30px;
+    font-weight: 500;
+}
+#menu{
+     
+    color: #145d3d;
+    border-bottom: 2px solid #145d3d;
+    padding-bottom: 8px;
+    margin-top: 10px;
+}
+
+#searchBar{
+    height: 35px;
+    width: 25%;
+    /* background-color: aquamarine; */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0px 15px;
+    border-radius: 90px;
+    border: 1px solid grey;
+    position: relative;
+}
+
+.ri-search-line{
+    color: rgb(236, 143, 3);
+}
+#searchBar p{
+    font-size: 11px;
+    opacity: 0.7;
+    font-family: mont;
+    width: 220px;
+    
+}
+.ri-shopping-bag-4-fill{
+border-left: 1px solid grey;
+padding-left: 10px;
+font-size: 19px;
+}
+
+.itemCount{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(161, 3, 3);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: mont ;
+    font-size: 8px;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+}
+
+/* maindesign */
+
+#container{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    /* background-color: blue; */
+}
+
+#container .container1{
+    height: 400px;
+    width: 45%;
+    padding-top: 0.1px;
+}
+#container .container1 .assurity{
+    height: 25px;
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    font-size: 10px;
+    font-weight: 500;
+    color: #145d3d;
+    gap: 5px;
+    border: 1px solid #145d3d;
+    font-family: mont;
+    margin-top: 40px;
+}
+
+#container .container1 h1{
+    margin-top: 15px;
+    font-family: mont;
+    font-size: 50px;
+    
+}
+
+#container .container1 h1 span{
+    color: #145d3d;
+    
+}
+#container .container1 img{
+    height: 50px;
+    width: 300px;
+}
+
+#container .container1 #cp{
+    font-size: 13px;
+    font-family: mont;
+    opacity: 0.8;
+}
+
+#btns{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+}
+#btns .atc{
+    height: 40px;
+    width: 180px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    /* justify-content: ; */
+    gap: 20px;
+    border-radius: 50px;
+    font-family: mont;
+    font-size: 15px;
+    padding-left: 5px;
+}
+#btns .atc .ri-shopping-basket-fill{
+    height: 20px;
+width: 20px;
+border-radius: 50%;
+background-color:#f2c466 ;
+ display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    color: black;
+    font-size: 20px;
+}
+#btns .atc a{
+    font-size: 13px;
+}
+
+#btns .count{
+    height: 35px;
+    width: 120px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 30px;
+    margin-left: 20px;
+    box-shadow: 0px 0px 5px rgb(189, 189, 189);
+}
+#btns .count .countp1{
+    /* font-size: 20px; */
+    font-weight: 900;
+    border-right: 1px solid rgb(226, 226, 226);
+    padding-right: 10px;
+}
+
+#btns .count .countp2{
+    font-size: 20px;
+    border-right: 1px solid rgb(226, 226, 226);
+    padding-right: 10px;
+    color: rgb(161, 3, 3);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+}
+
+#quality{
+    height: 35px;
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    align-items: center;
+    /* justify-content: space-between; */
+}
+
+#quality .q1{
+    height: 35px;
+    width:40% ;
+    display: flex;
+}
+
+#quality .q1 .ri-leaf-fill{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    border: 1px solid #145d3d ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#quality .q1 #qt{
+    margin-left: 10px;
+}
+
+#quality .q1 #qt #qt1{
+   font-size: 13px;
+   font-weight: 600;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+#quality .q1 #qt #qt2{
+   font-size: 10px;
+   font-weight: 400;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+
+#quality .q2{
+    height: 35px;
+    width:35% ;
+    display: flex;
+    margin-left: 10px;
+}
+
+#quality .q2 .ri-fire-fill{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    border: 1px solid #f1ba03 ;
+    color: #f1ba03;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#quality .q2 #qt2{
+    margin-left: 10px;
+}
+
+#quality .q2 #qt2 #qt21{
+   font-size: 13px;
+   font-weight: 600;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+#quality .q2 #qt2 #qt22{
+   font-size: 10px;
+   font-weight: 400;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+#quality .q3{
+    height: 35px;
+    width:40% ;
+    display: flex;
+    margin-left: 10px;
+}
+
+#quality .q3 .ri-poker-hearts-fill{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    border: 1px solid rgb(202, 6, 6) ;
+    color: rgb(202, 6, 6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#quality .q3 #qt3{
+    margin-left: 10px;
+}
+
+#quality .q3 #qt3 #qt31{
+   font-size: 13px;
+   font-weight: 600;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+#quality .q3 #qt3 #qt32{
+   font-size: 10px;
+   font-weight: 400;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+#container .container2{
+    height: 500px;
+    width: 40%;
+    position: relative;
+    object-fit: cover;
+}
+
+
+#container .container2 img{
+     height: 500px;
+    width: 100%;
+    padding-top: 0.1px;
+    /* display: flex; */
+
+    /* position: absolute;
+    left: -50px; */
+    /* object-fit: cover; */
+}
+
+#container .container3 {
+    height: 500px;
+    width: 25%;
+    /* background-color: aquamarine; */
+    display: flex;
+    align-items: center;
+}
+
+#container .container3 .flavour .flavour1{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    height: 50px;
+    width: 100%;
+}
+
+#container .container3 .flavour .flavour1 i{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #145d3d;
+    color: rgb(128, 2, 2);
+    font-size: 30px;
+    
+
+}
+
+#container .container3 .flavour .flavour1 .fh{
+    font-size: 15px;
+    font-family: mont;
+    font-weight: 600;
+     margin-left: 10px;
+    
+}
+#container .container3 .flavour .flavour1 .fd{
+    font-size: 12px;
+    font-family: mont;
+    font-weight: 400;
+     margin-left: 10px;
+    opacity: 0.8;
+}
+
+/* --------- */
+
+
+#container .container3 .flavour .flavour2{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: 40px;
+    
+}
+
+#container .container3 .flavour .flavour2 i{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #d92431;
+    color: rgb(253, 171, 171);
+    font-size: 30px;
+    
+
+}
+
+#container .container3 .flavour .flavour2 .fh2{
+    font-size: 15px;
+    font-family: mont;
+    font-weight: 600;
+     margin-left: 10px;
+    
+}
+#container .container3 .flavour .flavour2 .fd2{
+    font-size: 12px;
+    font-family: mont;
+    font-weight: 400;
+     margin-left: 10px;
+    opacity: 0.8;
+}
+
+/* ------------- */
+
+
+#container .container3 .flavour .flavour3{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: 40px;
+    
+}
+
+#container .container3 .flavour .flavour3 i{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9b12e;
+    color: #f53c04;
+    font-size: 30px;
+    
+
+}
+
+#container .container3 .flavour .flavour3 .fh3{
+    font-size: 15px;
+    font-family: mont;
+    font-weight: 600;
+     margin-left: 10px;
+    
+}
+#container .container3 .flavour .flavour3 .fd3{
+    font-size: 12px;
+    font-family: mont;
+    font-weight: 400;
+     margin-left: 10px;
+    opacity: 0.8;
+}
+
+
+footer{
+    height: 200px;
+    width: 100%;
+    border-radius: 30px;
+    background-color: #206447;
+    display: flex;
+    /* padding: 30px; */
+    margin-top: -15px;
+    justify-content: space-evenly;
+    align-items: center;
+    /* position: absolute; */
+}
+
+#footer-div1{
+    height: 70%;
+    width: 20%;
+    /* background-color: #9aecc9; */
+}
+
+#footer-div1 h3{
+    color: white;
+    font-family: mont;
+    font-size: 25px;
+    font-weight: 600;
+    border-bottom:1px solid rgb(224, 128, 2);
+    padding-bottom: 10px;
+    width: 80%;
+}
+
+#footer-div1-div{
+    height: 50px;
+    width: 60%;
+    /* background-color: aqua; */
+    margin-top: 13px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#footer-div1-div .leftArrow{
+    height: 50px;
+    width: 50px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+
+
+}
+#footer-div1-div .leftArrow i{
+    opacity: 0.6;
+}
+
+#footer-div1-div .rightArrow{
+    height: 50px;
+    width: 50px;
+    background-color: #fff;
+       border-radius: 50%;
+         display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+
+}
+
+
+#footer-div2{
+    height: 70%;
+    width: 23%;
+    background-color: #fff;
+    display: flex;
+    border-radius: 20px;
+    padding: 10px;
+    position: relative;
+    /* justify-content: space-between; */
+}
+
+#footer-div2 img{
+    height: 145px;
+    /* width: 100px; */
+      display: flex;
+      
+        position: relative;
+        top: -20px;
+
+
+}
+
+#footer-div2-div{
+    height: 100%;
+    width: 100%;
+    font-family: mont;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+#footer-div2-div .bb{
+    font-size: 13px;
+    font-weight: 700;
+
+}
+
+#footer-div2-div .star{
+    display: flex;
+    margin-top: 8px;
+    font-size: 12px;
+    /* justify-content: space-evenly; */
+}
+#footer-div2-div .star i{
+    color: #f1ba03;
+}
+#footer-div2-div .star .rating{
+    margin-left: 15px;
+}
+
+#footer-div2-div .price{
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 600;
+
+}
+
+#footer-div2-div button{
+    padding: 8px 15px;
+    border-radius: 40px;
+    border: none;
+    margin-top: 10px;
+    font-size: 11px;
+    background-color: #d92431;
+    color: wheat;
+}
+
+
+#footer-div2-div button i{
+    margin-left: 10px;
+}
+
+
+#footer-div3{
+    height: 70%;
+    width: 23%;
+    background-color: #9aecc9;
+}
+
+#footer-div4{
+    height: 70%;
+    width: 23%;
+    background-color: #ee12b7;
+}
+
+
